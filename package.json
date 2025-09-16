@@ -12,5 +12,8 @@
   "devDependencies": {
     "chai": "^6.0.1",
     "cypress": "^15.2.0"
+  },
+  "dependencies": {
+    "cypress-mochawesome-reporter": "^4.0.2"
   }
 }
